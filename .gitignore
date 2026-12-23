@@ -1,0 +1,8 @@
+.venv/
+cache/
+__pycache__/
+core/v2_log.txt
+core/v2_*.csv
+*.lic
+*.pdf
+.env
